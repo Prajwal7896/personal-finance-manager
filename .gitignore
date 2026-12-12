@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.DS_Store
+# Keep personal financial data and generated backups out of public repositories.
+data/expenses.csv
+backups/*
+!backups/.gitkeep
+reports/*
+!reports/.gitkeep
